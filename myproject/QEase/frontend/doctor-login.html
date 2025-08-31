@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Doctor Login - QueueEase</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="auth-page">
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h2 class="logo">QueueEase</h2>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" onclick="window.location.href='role-select.html'">Back</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Doctor Login Section -->
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-header">
+                    <h1>Doctor Login</h1>
+                    <p>Enter your credentials to access the dashboard</p>
+                </div>
+
+                <form class="auth-form doctor-login-form">
+                    <div class="form-group">
+                        <label for="doctorCode">Doctor Code</label>
+                        <input type="password" id="doctorCode" placeholder="Enter doctor code (108)" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 QueueEase. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/doctor-login.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard - QueueEase</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="auth-page">
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h2 class="logo">QueueEase</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="about.html" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="doctor.html" class="nav-link">Doctor</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="logoutBtn">Logout</button>
+            </div>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Dashboard Section -->
+    <section class="dashboard-section">
+        <div class="container">
+            <div class="dashboard-container">
+                <div class="dashboard-header">
+                    <h1>Welcome to Your Dashboard</h1>
+                    <p id="welcomeMessage">Manage your queue and track your waiting time</p>
+                </div>
+
+                <!-- Token Card -->
+                <div class="token-card">
+                    <h2 class="token-label">Your Token Number</h2>
+                    <div class="token-number" id="tokenNumber">--</div>
+                    <p>Please wait for your turn to be called</p>
+                </div>
+
+                <!-- Waiting Information -->
+                <div class="waiting-info">
+                    <h2>Estimated Waiting Time</h2>
+                    <div class="waiting-time" id="waitingTime">15-20 minutes</div>
+                    <p>Current position in queue: <span id="queuePosition">5</span></p>
+                </div>
+
+                <!-- Dashboard Actions -->
+                <div class="dashboard-actions">
+                    <button class="btn btn-primary" id="generateTokenBtn">Generate New Token</button>
+                    <button class="btn btn-outline" id="refreshBtn">Refresh Status</button>
+                    <button class="btn btn-outline" id="viewHistoryBtn">View History</button>
+                </div>
+
+                <!-- Recent Activity -->
+                <div class="recent-activity">
+                    <h2>Recent Activity</h2>
+                    <div class="activity-list" id="activityList">
+                        <div class="activity-item">
+                            <span class="activity-icon">🎫</span>
+                            <div class="activity-content">
+                                <p>Token generated successfully</p>
+                                <small>Just now</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 QueueEase. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

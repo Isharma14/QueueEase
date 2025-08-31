@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Doctor Dashboard - QueueEase</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="auth-page">
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <h2 class="logo">QueueEase</h2>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="logoutBtn">Logout</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Doctor Dashboard Section -->
+    <section class="dashboard-section">
+        <div class="container">
+            <div class="dashboard-container">
+                <div class="dashboard-header">
+                    <h1>Doctor Dashboard</h1>
+                    <p>Manage patient queue and consultations</p>
+                </div>
+
+                <!-- Current Queue Status -->
+                <div class="queue-status">
+                    <h2>Current Queue Status</h2>
+                    <div class="status-cards">
+                        <div class="status-card">
+                            <h3>Currently Serving</h3>
+                            <div class="token-number" id="currentToken">--</div>
+                            <p>Patient: <span id="currentPatient">--</span></p>
+                        </div>
+                        <div class="status-card">
+                            <h3>Waiting Patients</h3>
+                            <div class="waiting-count" id="waitingCount">0</div>
+                            <p>In queue</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Patient Queue List -->
+                <div class="queue-list">
+                    <h2>Patient Queue</h2>
+                    <div class="queue-table" id="queueTable">
+                        <div class="table-header">
+                            <span>Token</span>
+                            <span>Patient Name</span>
+                            <span>Status</span>
+                            <span>Action</span>
+                        </div>
+                        <div class="table-body" id="queueBody">
+                            <!-- Queue items will be populated here -->
+                            <div class="no-patients">No patients in queue</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor Actions -->
+                <div class="doctor-actions">
+                    <button class="btn btn-primary" id="nextPatientBtn">Next Patient</button>
+                    <button class="btn btn-outline" id="refreshQueueBtn">Refresh Queue</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 QueueEase. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/doctor-dashboard.js"></script>
+</body>
+</html>
